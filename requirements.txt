@@ -1,0 +1,21 @@
+# ============================================================
+# requirements.txt
+# ============================================================
+# Instalar todo:
+#   pip install -r requirements.txt
+#
+# Para PostgreSQL en producción, agregar también:
+#   psycopg2-binary==2.9.9
+# ============================================================
+
+# Framework web y servidor ASGI
+fastapi[standard]==0.115.5
+
+# ORM + validación (versión con SQLModel)
+sqlmodel==0.0.21
+
+# Validación de datos — incluido en FastAPI, pero declarado explícitamente
+pydantic==2.9.2
+
+# Variables de entorno desde archivo .env
+python-dotenv==1.0.1

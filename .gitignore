@@ -1,0 +1,46 @@
+# ============================================================
+# .gitignore — Python / FastAPI
+# ============================================================
+
+# --- Entornos virtuales ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# --- Variables de entorno (¡nunca subir al repo!) ---
+.env
+.env.*
+!.env.example
+
+# --- Bases de datos locales ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Archivo de datos JSON (datos de desarrollo) ---
+json_version/datos.json
+
+# --- IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- macOS ---
+.DS_Store
+
+# --- Testing ---
+.pytest_cache/
+.coverage
+htmlcov/
